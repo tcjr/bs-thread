@@ -1,0 +1,70 @@
+{
+  "name": "bs-thread",
+  "version": "0.0.0",
+  "description": "An Ember component, packaged as a widget to embed in any page",
+  "license": "MIT",
+  "author": "",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./global": "./dist/index.iife.js"
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsdown",
+    "dev": "vite",
+    "prepack": "tsdown",
+    "start": "tsdown --watch",
+    "lint:eslint": "eslint . --cache",
+    "lint:eslint:fix": "eslint . --fix",
+    "lint": "concurrently \"pnpm:lint:*(!fix)\" --names \"lint:\" --prefixColors auto",
+    "lint:fix": "concurrently \"pnpm:lint:*:fix\" --names \"fix:\" --prefixColors auto && pnpm format",
+    "format": "prettier --write .",
+    "lint:prettier": "prettier --check .",
+    "lint:types": "tsc --noEmit --runExternalCode",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:ui": "vitest --ui"
+  },
+  "devDependencies": {
+    "@babel/plugin-transform-typescript": "^7.29.15",
+    "@ember/library-tsconfig": "^2.0.0",
+    "@ember/test-helpers": "^5.8.0",
+    "@glimmer/component": "^2.2.1",
+    "@glint/ember-tsc": "^1.14.4",
+    "@glint/template": "^1.11.1",
+    "@nullvoxpopuli/ember-rolldown": "3.0.1",
+    "@nullvoxpopuli/ember-vite": "2.1.0",
+    "@typescript/native": "npm:typescript@^7.1.0-dev.20261125.1",
+    "@vitest/browser": "^4.1.12",
+    "@vitest/browser-webdriverio": "^4.1.12",
+    "@vitest/ui": "^4.1.12",
+    "babel-plugin-ember-template-compilation": "^4.0.2",
+    "concurrently": "^9.2.5",
+    "decorator-transforms": "^2.4.0",
+    "ember-content-mapper": "^0.3.2",
+    "ember-eslint": "^1.1.0",
+    "ember-source": "~7.4.1",
+    "ember-vitest": "^0.4.0",
+    "eslint": "^10.15.0",
+    "prettier": "^3.10.1",
+    "prettier-plugin-ember-template-tag": "^2.1.8",
+    "tsdown": "^0.23.7",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
+    "vite": "^8.3.8",
+    "vitest": "^4.1.12",
+    "webdriverio": "^9.33.1"
+  },
+  "engines": {
+    "node": ">= 24"
+  },
+  "ember": {
+    "edition": "octane"
+  }
+}
