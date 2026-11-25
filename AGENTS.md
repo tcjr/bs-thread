@@ -7,7 +7,9 @@ An Ember widget, generated with [ember.nvp](https://github.com/NullVoxPopuli/emb
 
 After a change, run these scripts in this order:
 
-1. `pnpm build`
+1. `pnpm lint`
+2. `pnpm test`
+3. `pnpm build`
 
 ## Scripts
 
@@ -15,6 +17,16 @@ After a change, run these scripts in this order:
 - `pnpm dev`: `vite`
 - `pnpm prepack`: `tsdown`
 - `pnpm start`: `tsdown --watch`
+- `pnpm lint:eslint`: `eslint . --cache`
+- `pnpm lint:eslint:fix`: `eslint . --fix`
+- `pnpm lint`: `concurrently "pnpm:lint:*(!fix)" --names "lint:" --prefixColors auto`
+- `pnpm lint:fix`: `concurrently "pnpm:lint:*:fix" --names "fix:" --prefixColors auto && pnpm format`
+- `pnpm format`: `prettier --write .`
+- `pnpm lint:prettier`: `prettier --check .`
+- `pnpm lint:types`: `tsc --noEmit --runExternalCode`
+- `pnpm test`: `vitest run`
+- `pnpm test:watch`: `vitest`
+- `pnpm test:ui`: `vitest --ui`
 
 ## Modern Ember
 
