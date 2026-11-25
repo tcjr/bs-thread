@@ -11,7 +11,10 @@ With a bundler, import `mount` and give it an element:
 ```js
 import { mount } from "bs-thread";
 
-let widget = mount(document.querySelector("#widget"), { title: "Clicks", step: 2 });
+let widget = mount(document.querySelector("#widget"), {
+  title: "Clicks",
+  step: 2,
+});
 
 widget.update({ step: 5 });
 widget.destroy();

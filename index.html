@@ -19,7 +19,10 @@
       import { mount } from "./src/index.ts";
 
       // `widget` is on window, to call `widget.update({ step: 5 })` from the console.
-      window.widget = mount(document.querySelector("#widget"), { title: "Clicks", step: 2 });
+      window.widget = mount(document.querySelector("#widget"), {
+        title: "Clicks",
+        step: 2,
+      });
     </script>
   </body>
 </html>

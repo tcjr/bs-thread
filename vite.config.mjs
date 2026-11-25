@@ -1,5 +1,5 @@
-import { defineConfig } from "vite";
-import { ember } from "@nullvoxpopuli/ember-vite";
+import { defineConfig } from 'vite';
+import { ember } from '@nullvoxpopuli/ember-vite';
 
 /**
  * Vite runs the development server (`pnpm dev`), which serves index.html.

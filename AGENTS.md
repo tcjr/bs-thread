@@ -1,4 +1,5 @@
 <!-- ember.nvp:start -->
+
 # bs-thread
 
 An Ember widget, generated with [ember.nvp](https://github.com/NullVoxPopuli/ember.nvp).
@@ -77,4 +78,5 @@ To add an arg:
 - Test files match `tests/**/*-test.{js,ts,gjs,gts}`. They run in headless Chrome.
 - To run one file: `pnpm test tests/unit/example-test.ts`.
 - To run only the tests whose names contain some text: `pnpm test -t "<text>"`.
+
 <!-- ember.nvp:end -->
