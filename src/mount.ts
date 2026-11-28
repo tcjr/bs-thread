@@ -19,7 +19,7 @@ export interface MountedWidget {
   destroy(): void;
 }
 
-const defaults: WidgetArgs = { title: 'Count', step: 1 };
+const defaults: WidgetArgs = { uri: '' };
 
 /**
  * Every widget renders through one shared owner.

@@ -18,10 +18,9 @@
     <script type="module">
       import { mount } from "./src/index.ts";
 
-      // `widget` is on window, to call `widget.update({ step: 5 })` from the console.
+      // `widget` is on window, to call `widget.update({ uri: "..." })` from the console.
       window.widget = mount(document.querySelector("#widget"), {
-        title: "Clicks",
-        step: 2,
+        uri: "https://bsky.app/profile/thebulwark.com/post/3n3cmdin4r22r",
       });
     </script>
   </body>
